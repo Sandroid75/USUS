@@ -1,4 +1,5 @@
 #!/bin/bash
+## Copyleft 1991-2026 by Sandroid75 (L)
 
 # Exit immediately in case of critical errors
 set -e
